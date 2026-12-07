@@ -1,0 +1,14 @@
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+tqdm
+torch
+torchvision
+timm
+opencv-python
+mediapipe
+grad-cam
+Pillow
+nbformat
